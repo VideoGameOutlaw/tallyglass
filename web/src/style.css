@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; overflow-x: hidden; }
+body {
+  font-family: Verdana, Geneva, sans-serif;
+  background: #0d0f13;
+  color: #d8dee9;
+  font-size: 15px;
+  line-height: 1.45;
+}
+header, main, footer { max-width: 1100px; margin: 0 auto; padding: 0 14px; }
+header h1 { margin: 16px 0 4px; font-size: 1.5rem; }
+header p { margin: 0 0 12px; color: #a8b0bd; }
+main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+@media (min-width: 900px) {
+  main { grid-template-columns: minmax(0, 1fr) 300px; }
+  .controls { grid-column: 1 / -1; }
+}
+.controls { display: grid; gap: 8px; min-width: 0; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; min-width: 0; }
+.grow { flex: 1 1 200px; display: flex; gap: 8px; align-items: center; min-width: 0; }
+input[type=range] { flex: 1 1 auto; margin: 0; min-width: 0; width: 100%; }
+button {
+  font: inherit; color: inherit; background: #1d222b; border: 1px solid #343b48;
+  border-radius: 6px; padding: 6px 12px; cursor: pointer;
+}
+button[aria-pressed=true] { background: #2c4a73; border-color: #4f7cb8; }
+.screen { min-width: 0; }
+canvas { display: block; width: 100%; height: auto; background: #14171c; border-radius: 6px; image-rendering: auto; }
+.status { margin: 6px 0 0; font-size: 0.8rem; color: #8c95a3; overflow-wrap: anywhere; }
+.inspector { min-width: 0; background: #14171c; border-radius: 6px; padding: 8px 10px; }
+.inspector h2 { font-size: 0.95rem; margin: 0 0 6px; }
+#actions { margin: 0; padding: 0; list-style: none; font-family: Menlo, Consolas, "DejaVu Sans Mono", monospace; font-size: 0.75rem; }
+#actions li { padding: 2px 4px; border-radius: 3px; overflow-wrap: anywhere; color: #a8b0bd; }
+#actions li.now { background: #2c4a73; color: #fff; }
+#actions .k { color: #f5c06f; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: pre; }
+footer { padding: 16px 14px 24px; font-size: 0.85rem; }
+footer a { color: #82c4ff; }

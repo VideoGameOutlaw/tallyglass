@@ -1,0 +1,26 @@
+   0----+----1----+----2----+----3----+----4----+----5----+----6----+----7----+----
+ 1|Tallyglass test card                                                            | DHT
+ 2|Tallyglass test card                                                            | DHB
+ 3|Double width line                                                               | DWL
+ 4|CJK: 中文字符 日本語のテキスト 한국어 텍스트                                    |
+ 5|Emoji: 😀 🚀 🎉 ❤️ 👍🏽 👩‍👩‍👧 🏳️‍🌈 flags 🇯🇵 🇫🇷 🇧🇷                                        |
+ 6|Combining: é ä ñ ộ Z̵̡a̶l̷g̴o̸                                                        |
+ 7|Box: ┌──┬──┐ │  │  │ ├──┼──┤ └──┴──┘  ▁▂▃▄▅▆▇█  ░▒▓                             |
+ 8|Styles: bold faint italic single double curly dotted strike inverse blink       |
+ 9|Palette:                                                                        |
+10|256:                                                                            |
+11|RGB:                                                                            |
+12|------------------------------------------------------------------------------- | w
+13|中 <- wrapped whole                                                             |
+14|Link: xterm control sequences                                                   |
+15|                                                                                |
+16|                                                                                |
+17|                                                                                |
+18|                                                                                |
+19|                                                                                |
+20|                                                                                |
+21|                                                                                |
+22|                                                                                |
+23|                                                                                |
+24|                                                                                |
+cursor 15,1

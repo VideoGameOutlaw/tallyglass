@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tallyglass: a terminal emulator core in TypeScript</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <header>
+    <h1>Tallyglass</h1>
+    <p>A terminal emulator core replaying recorded sessions. No shell, no network: every byte below comes from a generated recording.</p>
+  </header>
+  <main>
+    <section class="controls" aria-label="Playback">
+      <div class="row" role="group" aria-label="Recording">
+        <button type="button" data-rec="build" aria-pressed="true">Build log</button>
+        <button type="button" data-rec="dashboard" aria-pressed="false">Dashboard</button>
+        <button type="button" data-rec="unicode" aria-pressed="false">Unicode</button>
+      </div>
+      <div class="row">
+        <button type="button" id="play">Pause</button>
+        <label class="grow">Position <input id="pos" type="range" min="0" max="100" value="0" aria-label="Position"></label>
+      </div>
+      <div class="row">
+        <label class="grow">Columns <span id="colsOut">80</span><input id="cols" type="range" min="20" max="100" value="80" aria-label="Columns"></label>
+      </div>
+    </section>
+    <section class="screen" aria-label="Terminal">
+      <canvas id="term" aria-hidden="true"></canvas>
+      <div id="mirror" class="visually-hidden" role="region" aria-label="Terminal text"></div>
+      <p id="status" class="status"></p>
+    </section>
+    <section class="inspector" aria-label="Sequence inspector">
+      <h2>Parsed actions at the playhead</h2>
+      <ol id="actions"></ol>
+    </section>
+  </main>
+  <footer>
+    <a href="https://github.com/VideoGameOutlaw/tallyglass">Source on GitHub</a>
+  </footer>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

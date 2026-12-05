@@ -1,0 +1,8 @@
+   0----+----1----+
+ 1|Top half        | DHT
+ 2|Bottom h        | w DHB
+ 3|Wide li<        | w DWL
+ 4|single 012345678| w
+ 5|9AB             |
+ 6|                |
+cursor 3,8 pending-wrap

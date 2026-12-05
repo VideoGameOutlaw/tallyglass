@@ -1,0 +1,8 @@
+   0----+----
+ 1|0123456789| w
+ 2|ABC       |
+ 3|nowrap-ovl|
+ 4|abcdefghiZ|
+ 5|klmnopqrst|
+ 6|end       |
+cursor 6,4

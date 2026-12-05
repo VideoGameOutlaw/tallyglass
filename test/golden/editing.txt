@@ -1,0 +1,7 @@
+   0----+----1----+----
+ 1|The very quick brown|
+ 2|abcdhijkl  op       |
+ 3|==========|         |
+ 4|A   B      C       D|
+ 5|                    |
+cursor 4,20 pending-wrap

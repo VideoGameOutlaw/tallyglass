@@ -1,0 +1,26 @@
+   0----+----1----+----2----+----3----+----4----+----5----+----6----+----7----+----
+ 1| tallyglass monitor                                                             |
+ 2|┌─ cpu ────────────────────────────────┐┌─ events ─────────────────────────────┐|
+ 3|│ cpu0                               31%│041 GET /static/app.js 304            │|
+ 4|│ cpu1                               40%│042 GET /api/items?page=2 200         │|
+ 5|│ cpu2                                0%│043 POST /api/trade 201               │|
+ 6|│ cpu3                              100%│044 worker 3 idle                     │|
+ 7|│ cpu4                               23%│045 worker 3 idle                     │|
+ 8|│ cpu5                               89%│046 GET /static/app.js 304            │|
+ 9|│ cpu6                               47%│047 GET /api/items?page=2 200         │|
+10|│ cpu7                                0%│048 GET /api/items 200                │|
+11|│                                      ││049 WARN slow query 812ms             │|
+12|│                                      ││050 cache miss: values                │|
+13|│ ▄▄▄▄▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▃▃▃▃▃▃▃▃▃▄▃▃▃▃▃▃▃ ││051 GET /health 200                   │|
+14|│                                      ││052 ERROR upstream reset              │|
+15|│                                      ││053 cache miss: values                │|
+16|│                                      ││054 GET /health 200                   │|
+17|│                                      ││055 GET /health 200                   │|
+18|│                                      ││056 ERROR upstream reset              │|
+19|│                                      ││057 WARN slow query 812ms             │|
+20|│                                      ││058 POST /api/trade 201               │|
+21|│                                      ││059 POST /api/trade 201               │|
+22|└──────────────────────────────────────┘└──────────────────────────────────────┘|
+23|                                                                                |
+24| q  quit   p  pause  replayed recording, no shell                               |
+cursor 1,1 alt

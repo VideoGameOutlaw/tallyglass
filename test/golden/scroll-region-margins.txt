@@ -1,0 +1,9 @@
+   0----+----1-
+ 1|AAAAAAAAAAAA|
+ 2|BBB      BBB|
+ 3|CCCxyzwraCCC| w
+ 4|DDDp!    DDD|
+ 5|EEEEEEEE EEE|
+ 6|FFFFFFFFFFFF|
+ 7|GGGGGGGGGGGG|
+cursor 4,6
